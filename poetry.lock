@@ -2,18 +2,18 @@
 
 [[package]]
 name = "ansible"
-version = "15.0.0"
+version = "15.1.0"
 description = "Radically simple IT automation"
 optional = false
 python-versions = ">=3.13"
 groups = ["main"]
 files = [
-    {file = "ansible-15.0.0-py3-none-any.whl", hash = "sha256:c15fa794d926523f0794625ccc4021fe5d799eed1fd60be110e20922fc9086e1"},
-    {file = "ansible-15.0.0.tar.gz", hash = "sha256:28718fc080a750eb4fabaa87e837ce8fbf692f8ce7e929f93f8d29dfc8530c43"},
+    {file = "ansible-15.1.0-py3-none-any.whl", hash = "sha256:41746068bc0a87f9d574af37a2ad0666731e173ba6c92757643979db59c0f4d9"},
+    {file = "ansible-15.1.0.tar.gz", hash = "sha256:17d608b6d4e6f6425f0cd1f53dd055fd24f2ea5928e405cf32dcf4b922902fbf"},
 ]
 
 [package.dependencies]
-ansible-core = ">=2.22.0,<2.23.0"
+ansible-core = ">=2.22.1,<2.23.0"
 
 [[package]]
 name = "ansible-compat"
@@ -36,14 +36,14 @@ subprocess-tee = ">=0.4.1"
 
 [[package]]
 name = "ansible-core"
-version = "2.22.0"
+version = "2.22.1"
 description = "Radically simple IT automation"
 optional = false
 python-versions = ">=3.13"
 groups = ["main", "dev"]
 files = [
-    {file = "ansible_core-2.22.0-py3-none-any.whl", hash = "sha256:8285d4cc81c3e3eb2d954e75531724fe0ae154d228475638123451f034a74657"},
-    {file = "ansible_core-2.22.0.tar.gz", hash = "sha256:bf50b4a0cfa985e30585c7ba301897ea7050d224ca49d2816cab10e33a160e1c"},
+    {file = "ansible_core-2.22.1-py3-none-any.whl", hash = "sha256:12faa3d9d61e4334bc8b38be6bb896196feafd240778c119f31e901329a79b59"},
+    {file = "ansible_core-2.22.1.tar.gz", hash = "sha256:6e6d1a811f23e811b3279ffc18d856a885647402f60d342276885ba9d5e70475"},
 ]
 
 [package.dependencies]
@@ -1268,4 +1268,4 @@ dev = ["doc8", "flake8", "flake8-import-order", "rstcheck[sphinx]", "ruff", "sph
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13"
-content-hash = "e2c101e77a041962d9d9914a1680bc68e233d18bc1fc7b3200811902e0c5a060"
+content-hash = "808ee2642e503048735887d7ff7bb81a7d1ace76e2df73210c6c3281ba52b013"
