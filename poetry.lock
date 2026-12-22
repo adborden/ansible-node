@@ -843,14 +843,14 @@ dev = ["argcomplete", "asynctest ; python_version < \"3.11\"", "attrs (>=23.1)",
 
 [[package]]
 name = "pytest-testinfra"
-version = "10.2.2"
+version = "11.0.0"
 description = "Test infrastructures"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "pytest_testinfra-10.2.2-py3-none-any.whl", hash = "sha256:b785602b0aa868c858e4ef121a8cc0d13a81c04b74ec0364d70969540f8e7c31"},
-    {file = "pytest_testinfra-10.2.2.tar.gz", hash = "sha256:537fd5eb88da618c1f461248aa20594cf8d44512e8519b239837e83875e1e9cd"},
+    {file = "pytest_testinfra-11.0.0-py3-none-any.whl", hash = "sha256:bab1be9534e4e4799f9ba8bf05ce894ef3021f8045fb70dab27df8aaecc35a32"},
+    {file = "pytest_testinfra-11.0.0.tar.gz", hash = "sha256:715da9377f65c951bd1d47d73b12a283281ad6947b2b0a6a58fdc89eb3be959e"},
 ]
 
 [package.dependencies]
@@ -1268,4 +1268,4 @@ dev = ["doc8", "flake8", "flake8-import-order", "rstcheck[sphinx]", "ruff", "sph
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13"
-content-hash = "e2c101e77a041962d9d9914a1680bc68e233d18bc1fc7b3200811902e0c5a060"
+content-hash = "311647b3eee8f00e47206e0003487604e5424be88a25fc0aab9a067f0f2727a8"
